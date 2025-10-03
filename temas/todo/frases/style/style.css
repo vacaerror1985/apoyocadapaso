@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  color: white;
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle, #000000, #1454a7);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 2rem;
+
+}
+
+.contenedor {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+}
+
+.contenido-principal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.circulo {
+  background-color: #f1f1f1;
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  padding: 10px;
+  box-shadow: 0 0 20px #222;
+}
+
+.ilustracion {
+  width: 100px;
+  height:auto;
+  margin-bottom: 5px;
+}
+
+.botones {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.boton-caja {
+  border-radius: 20px;
+  padding: 0;
+  width: 320px;
+  box-shadow: 3px 3px 10px #00000044;
+}
+
+.boton-caja button {
+  width: 100%;
+  border: none;
+  font-size: 1.2rem;
+  padding: 15px;
+  background: transparent;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.color1 {
+  background-color: #cce6f6; /* celeste pastel */
+}
+
+.color2 {
+  background-color: #ebcce6; /* rosa pastel */
+}
+
+.color3 {
+  background-color: #a6b8ff; /* azul brillante */
+}
+
+.text-area {
+  margin-top: 40px;
+  background-color: white;
+  color: black;
+  padding: 25px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  display: none;
+  font-size: 1.1rem;
+}
+

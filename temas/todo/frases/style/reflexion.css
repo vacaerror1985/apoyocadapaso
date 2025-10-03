@@ -1,0 +1,62 @@
+.pagina-reflexion {
+  background-color: #fdfdfd;
+  color: black;
+  font-family: 'Georgia', serif;
+  padding: 0;
+  margin: 0;
+}
+
+.cuaderno {
+  max-width: 1000px;
+  margin: auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.encabezado-cuaderno {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+.espiral {
+  width: 25px;
+  height: 25px;
+  border: 5px solid #8b7300;
+  border-radius: 50%;
+  background-color: #fff8dc;
+}
+
+.contenido-reflexion {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+.imagen-reflexion {
+  width: 250px;
+  border-radius: 10px;
+}
+
+.texto-reflexion {
+  text-align: left;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.texto-reflexion h2 {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+audio {
+  margin-top: 20px;
+  width: 100%;
+}

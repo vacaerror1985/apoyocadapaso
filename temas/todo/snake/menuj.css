@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.menu-body {
+    background: #2a003f;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.menu-container {
+    text-align: center;
+}
+
+.menu-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #ffffff;
+    text-shadow: 2px 2px #000;
+}
+
+.menu-container button {
+    display: block;
+    margin: 20px auto;
+    padding: 20px 40px;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 40px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.menu-container button:hover {
+    background-color: #ddd;
+    transform: scale(1.05);
+}
+

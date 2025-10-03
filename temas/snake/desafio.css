@@ -1,0 +1,45 @@
+/* --- Estilo para la página del Desafío Diario --- */
+body {
+  background: #e0f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-family: Arial, sans-serif;
+  margin-bottom: 15px;
+  color: #1565c0;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+canvas {
+  background: #ffffff;
+  border: 3px solid #000;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Botón volver con la flecha */
+.back-button {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.back-button img {
+  width: 40px;
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.back-button img:hover {
+  transform: scale(1.15);
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acoso escolar y drogas</title>
+    <link rel="stylesheet" href="./style/style.css" />
+</head>
+
+<body>
+    <div class="contenedor">
+        <h1>Explora nuestros temas</h1>
+
+        <div class="contenido-principal">
+            <div class="circulo">
+                <img src="./img/Captura.PNG" alt="persona triste" class="ilustracion" />
+                <h2>Bullying</h2>
+            </div>
+
+            <div class="botones">
+                <div class="boton-caja color1">
+                    <button onclick="mostrarContenido('concepto')">Concepto</button>
+                </div>
+                <div class="boton-caja color2">
+                    <button onclick="mostrarContenido('caracteristicas')">Características</button>
+                </div>
+                <div class="boton-caja color3">
+                    <a href="reflexion.html" class="boton-caja color3">
+                        <button>Textos de reflexión</button>
+                    </a>
+                </div>
+                <div class="boton-caja color2">
+                    <button onclick="mostrarContenido('diario')">Diario de tus emociones</button>
+                </div>
+                <div class="boton-caja color1">
+                    <button onclick="mostrarContenido('juegos')">Juega y distrae tu mente</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="contenido" class="text-area"></div>
+    </div>
+
+    <script src="./script/index.js"></script>
+</body>
+
+</html>

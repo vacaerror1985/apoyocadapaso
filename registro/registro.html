@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="shortcut icon" href="../img/logoapoyo-modified.png" type="image/x-icon">
+    <link rel="stylesheet" href="./registro.css">
+</head>
+<body>
+
+    <video class="video-background" muted autoplay loop> 
+        <source src="videomp4/video inicio.mp4" type="video/mp4">
+    </video>
+
+    <div class="container">
+        <form class="formulario">
+            <h2>Regístrate</h2>
+
+            <label for="usuario">Usuario</label>
+            <input type="text" required id="usuario" placeholder="Nombre y Apellido">
+
+            <label for="email">Correo electrónico</label>
+            <input type="email" required id="email" placeholder="...@josegalan.edu.co">
+
+            <label for="password">Contraseña</label>
+            <div class="password-container">
+                <input type="password" required id="contraseña" placeholder="Contraseña">
+                <span class="toggle-password">👁</span>
+            </div>
+
+            <div class="terminos">
+                <input type="checkbox" id="terminos">
+                <label for="terminos">
+                    Acepto los <a href="../Terminos/terminos.html">Términos y Condiciones</a> y la 
+                    <a href="../Politica/politica.html">Política de privacidad</a>.
+                </label>
+            </div>
+            <button onclick="window.location.href = '../cuestionario/cuestionario.html'" type="submit" class="btn" value="registro"  >Continuar</button>
+    </div>
+
+    <script src="../Registro/registro.js"></script>
+</body>
+</html>

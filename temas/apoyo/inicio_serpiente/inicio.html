@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Snake con Pantalla Inicial</title>
+<link rel="stylesheet" href="inicio.css" />
+</head>
+<body>
+
+  <div class="container">
+<div id="pantalla-inicial">
+  <img src="./descarga.png" alt="Serpiente feliz con frutas" />
+  <div class="botones">
+  <div class="boton jugar">
+        <button onclick="window.location.href='../juego_serpiente/serpiente.html'">
+           <b>Jugar</b>
+        </button>
+    </div>
+   <div class="boton Desafio diario">
+        <button onclick="window.location.href='../Desafio_serpiente/desafio.html'">
+            <b>Desafio diario</b>
+        </button>
+    </div>
+  </div>
+</div>
+
+<div id="pantalla-juego" style="display:none;">
+  <canvas id="game" width="400" height="400"></canvas>
+  <button onclick="location.reload()">Reiniciar</button>
+</div>
+
+ <a href="../menu_juegos/menuj.html" class="flecha">
+                        <img src="./flecha-izquierda.png" alt="Volver" />
+                    </a>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

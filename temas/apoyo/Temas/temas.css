@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  color: white;
+  height: 100vh;
+  background: linear-gradient(135deg, #000000, #0a2d64, #124b9c);
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+}
+
+.contenedor {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+}
+
+.contenido-principal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.circulo {
+  background-color: #f1f1f1;
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  position: relative; 
+  color: black;
+  box-shadow: 0 0 20px #222;
+}
+
+.ilustracion {
+  width: 150px;
+  height: auto;
+  position: absolute;
+  top: 50%;  
+  left: 50%;  
+  transform: translate(-50%, -70%); 
+}
+
+.circulo h2 {
+  position: absolute;
+  bottom: 40px;  
+  left: 50%;
+  transform: translateX(-51%);
+  margin: 0;
+}
+
+
+.botones {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.boton-caja {
+  border-radius: 20px;
+  padding: 0;
+  width: 320px;
+  box-shadow: 3px 3px 10px #00000044;
+  text-align: center;
+}
+
+.boton-caja button {
+  width: 100%;
+  border: none;
+  font-size: 1.2rem;
+  padding: 15px;
+  background: transparent;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.color1 {
+  background-color: #cce6f6; 
+}
+
+.color2 {
+  background-color: #ebcce6;
+}
+
+.color3 {
+  background-color: #a6b8ff; 
+}
+
+.text-area {
+  margin-top: 40px;
+  background-color: white;
+  color: black;
+  padding: 25px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  display: none;
+  font-size: 1.1rem;
+}
+.inicio {
+  position: absolute;  
+  top: 15px;          
+  left: 15px;          
+  z-index: 1000;       
+}
+
+.inicio img {
+  width: 50px;         
+  height: auto;
+  cursor: pointer;     
+  transition: transform 0.2s ease;
+}
+
+.inicio img:hover {
+  transform: scale(1.1);  
+}
+
+.configuracion{
+    position: absolute;  
+  top: 15px;           
+  right: 15px;          
+  z-index: 1000;       
+}
+.configuracion img{
+  width: 50px;        
+  height: auto;
+  cursor: pointer;     
+  transition: transform 0.2s ease;
+}
+.configuracion img:hover{
+ transform: scale(1.1); 
+}

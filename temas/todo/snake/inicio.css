@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #e0f7fa;
+  margin: 0;
+  padding: 20px;
+}
+
+#pantalla-inicial img {
+  width: 100%;
+  max-width: 500px;
+}
+
+.botones {
+  margin-top: 15px;
+}
+
+button {
+  font-size: 16px;
+  padding: 10px 25px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #2979ff;
+  color: white;
+}
+
+button:hover {
+  background-color: #1565c0;
+}
+
+#pantalla-juego {
+  margin-top: 20px;
+}
+
+canvas {
+  background-color: #b2ff59;
+  display: block;
+  margin: 0 auto 10px;
+  border-radius: 10px;
+}
